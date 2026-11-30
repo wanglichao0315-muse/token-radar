@@ -1,0 +1,4 @@
+# Local build output and the sealed input stay out of the entry.
+out/
+input/
+node_modules/
